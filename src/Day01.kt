@@ -33,11 +33,11 @@ fun main() {
     println(part2(input))
 }
 
-fun part1(input: String): Int = productOfTop3(input, true)
+private fun part1(input: String): Int = productOfTop3(input, true)
 
-fun part2(input: String): Int = productOfTop3(input, false)
+private fun part2(input: String): Int = productOfTop3(input, false)
 
-fun productOfTop3(input: String, reversed: Boolean): Int =
+private fun productOfTop3(input: String, reversed: Boolean): Int =
     input.trim()
         .lines()
         .map { it.toInt() }
