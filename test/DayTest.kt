@@ -20,19 +20,21 @@ import org.junit.jupiter.api.TestFactory
  */
 abstract class DayTest(
     private val day: Day,
-    private val part1: List<Pair<String, Any>>,
-    private val part2: List<Pair<String, Any>> = emptyList(),
+    private val part1: Samples,
+    private val part2: Samples = emptyList(),
 ) {
     @TestFactory
-    fun part1() = samples(part1, day::part1)
+    fun `part 1`() = samples(part1, day::part1)
 
     @TestFactory
-    fun part2() = samples(part2, day::part2)
+    fun `part 2`() = samples(part2, day::part2)
 
-    private fun samples(cases: List<Pair<String, Any>>, solve: (String) -> Any): List<DynamicTest> =
+    private fun samples(cases: Samples, solve: (String) -> Any): List<DynamicTest> =
         cases.mapIndexed { i, (sample, expected) ->
             dynamicTest("sample ${i + 1}") {
                 assertEquals(expected.toString(), solve(sample.trimIndent()).toString())
             }
         }
 }
+
+typealias Samples = List<Pair<String, Any>>

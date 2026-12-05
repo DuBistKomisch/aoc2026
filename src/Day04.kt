@@ -14,10 +14,9 @@ private fun hasPeriod(line: String, size: Int): Boolean {
     val pattern = line.take(size).toCharArray()
     line.chunked(size).drop(1).forEach { chunk ->
         chunk.forEachIndexed { i, c ->
-            if (pattern[i] == WILDCARD) {
-                pattern[i] = c
-            } else if (c != WILDCARD && pattern[i] != c) {
-                return false
+            when {
+                pattern[i] == WILDCARD -> pattern[i] = c
+                c != WILDCARD && pattern[i] != c -> return false
             }
         }
     }

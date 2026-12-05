@@ -27,11 +27,9 @@ private fun hasSquare(grid: Set<Point>, point: Point, size: Int, rotation: Int =
 }
 
 private fun parse(input: String): Set<Point> = buildSet {
-    input.lineSequence().forEachIndexed { y, line ->
+    input.lines().forEachIndexed { y, line ->
         line.forEachIndexed { x, c ->
-            if (c == '#') {
-                add(Point(x, y))
-            }
+            if (c == '#') add(Point(x, y))
         }
     }
 }

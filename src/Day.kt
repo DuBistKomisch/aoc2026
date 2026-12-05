@@ -1,4 +1,5 @@
-import java.io.File
+import kotlin.io.path.Path
+import kotlin.io.path.readText
 import kotlin.time.DurationUnit
 import kotlin.time.measureTimedValue
 
@@ -22,7 +23,7 @@ interface Day {
 
     /** Runs both parts against `input/dNN` and prints each answer with how long it took. */
     fun solve() {
-        val input = File("input/d" + javaClass.simpleName.removePrefix("Day")).readText().trimEnd()
+        val input = Path("input/d${javaClass.simpleName.removePrefix("Day")}").readText().trimEnd()
         timed("Part 1") { part1(input) }
         timed("Part 2") { part2(input) }
     }

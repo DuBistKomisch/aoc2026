@@ -7,8 +7,7 @@ object Day01 : Day {
 }
 
 private fun productOfTop3(input: String, mostCommon: Boolean): Int {
-    val byCount = input
-        .lines()
+    val byCount = input.lines()
         .map { it.toInt() }
         .groupingBy { it }
         .eachCount()
