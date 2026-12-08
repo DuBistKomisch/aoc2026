@@ -1,0 +1,23 @@
+<component name="libraryTable">
+  <library name="optimization.kotlin.dsl" type="repository">
+    <properties maven-id="io.github.bartlomiejkrawczyk:optimization-kotlin-dsl:1.2.1">
+      <exclude>
+        <dependency maven-id="org.jetbrains.kotlin:kotlin-stdlib" />
+        <dependency maven-id="com.google.ortools:ortools-linux-x86-64" />
+        <dependency maven-id="com.google.ortools:ortools-linux-aarch64" />
+        <dependency maven-id="com.google.ortools:ortools-darwin-x86-64" />
+        <dependency maven-id="com.google.ortools:ortools-win32-x86-64" />
+      </exclude>
+    </properties>
+    <CLASSES>
+      <root url="jar://$MAVEN_REPOSITORY$/io/github/bartlomiejkrawczyk/optimization-kotlin-dsl/1.2.1/optimization-kotlin-dsl-1.2.1.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/google/ortools/ortools-java/9.15.6755/ortools-java-9.15.6755.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/google/ortools/ortools-darwin-aarch64/9.15.6755/ortools-darwin-aarch64-9.15.6755.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/google/protobuf/protobuf-java/4.33.1/protobuf-java-4.33.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
